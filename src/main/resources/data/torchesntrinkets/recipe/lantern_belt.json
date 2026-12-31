@@ -13,11 +13,11 @@
       "item": "minecraft:chain"
     },
     "T": {
-      "item": "minecraft:soul_lantern"
+      "item": "minecraft:lantern"
     }
   },
   "result": {
-    "item": "torchesntrinkets:soul_lantern_belt",
+    "id": "torchesntrinkets:lantern_belt",
     "count": 1
   }
 }
