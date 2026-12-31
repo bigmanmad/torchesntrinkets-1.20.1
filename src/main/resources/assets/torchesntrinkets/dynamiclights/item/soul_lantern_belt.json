@@ -1,5 +1,7 @@
 {
-  "item": "torchesntrinkets:soul_lantern_belt",
+  "match": {
+    "item": "torchesntrinkets:soul_lantern_belt"
+  },
   "luminance": 10,
   "water_sensitive": false
 }

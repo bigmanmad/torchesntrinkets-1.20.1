@@ -1,5 +1,7 @@
 {
-  "item": "torchesntrinkets:lantern_belt",
+  "match": {
+    "item": "torchesntrinkets:lantern_belt"
+  },
   "luminance": 15,
   "water_sensitive": false
 }
